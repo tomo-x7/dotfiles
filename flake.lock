@@ -18,6 +18,24 @@
         "type": "github"
       }
     },
+    "flake-parts_2": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_2"
+      },
+      "locked": {
+        "lastModified": 1785627969,
+        "narHash": "sha256-4dtXQk/NMePegK/nWp5NSeuZKLATItOq61lpEvmXqGw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "427bf4bd9435fdf21321c8cc628c24efc14c0f7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -69,12 +87,28 @@
         "type": "github"
       }
     },
+    "nixpkgs-lib_2": {
+      "locked": {
+        "lastModified": 1785031560,
+        "narHash": "sha256-OmshNvn2vupOFpYinLUu+1Dnpu4n7Q5N3ggGVNHpkUI=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "0e79af5e3d4dcfcd676ab5ba3f95d2e3352e078c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "sops-nix": "sops-nix",
-        "wl_shimeji": "wl_shimeji"
+        "wl_shimeji": "wl_shimeji",
+        "wl_shimeji_sway": "wl_shimeji_sway"
       }
     },
     "sops-nix": {
@@ -118,6 +152,51 @@
         "submodules": true,
         "type": "git",
         "url": "https://github.com/CluelessCatBurger/wl_shimeji"
+      }
+    },
+    "wl_shimeji_2": {
+      "inputs": {
+        "flake-parts": "flake-parts_2",
+        "nixpkgs": [
+          "wl_shimeji_sway",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1786602151,
+        "narHash": "sha256-WXvjsLAdcWozy0LS0h1/915v/sqxVp0Z5Pa9XYagFvc=",
+        "ref": "refs/heads/main",
+        "rev": "787b5a072a9d1439af26fb2d247ba0822498023c",
+        "revCount": 248,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/CluelessCatBurger/wl_shimeji"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/CluelessCatBurger/wl_shimeji"
+      }
+    },
+    "wl_shimeji_sway": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "wl_shimeji": "wl_shimeji_2"
+      },
+      "locked": {
+        "lastModified": 1796845129,
+        "narHash": "sha256-GBQlH+9/7sbTj1w+4Kgv9119z5Pqi+Zye2S7TmiTby0=",
+        "ref": "refs/heads/main",
+        "rev": "ccdce072e42dd38df79a214a2e0296b9ba35f5f9",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/tomo-x7/wl_shimeji.swaysupport"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://github.com/tomo-x7/wl_shimeji.swaysupport"
       }
     }
   },
