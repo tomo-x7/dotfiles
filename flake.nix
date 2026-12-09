@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
-  outputs = { self, nixpkgs, sops-nix, home-manager, ... }:
+  outputs = { self, nixpkgs, sops-nix, home-manager, ... }@inputs:
   let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
@@ -20,6 +20,7 @@
     nixosConfigurations = {
     	tomo-nix = nixpkgs.lib.nixosSystem {
     		inherit system;
+    		specialArgs = { inherit inputs; };
     		modules = [
     			./nixos/configuration.nix
     			sops-nix.nixosModules.sops
@@ -27,6 +28,7 @@
     			{
     			  home-manager.useGlobalPkgs = true;
     			  home-manager.useUserPackages = true;
+    			  home-manager.extraSpecialArgs = { inherit inputs; };
     			  home-manager.users.tomo = import homenix;
     			}
     		];
@@ -34,6 +36,7 @@
     };
     homeConfigurations.tomo = home-manager.lib.homeManagerConfiguration {
       inherit pkgs;
+      extraSpecialArgs = { inherit inputs; };
       modules = [ (import homenix) ];
     };
     devShells.${system}.sops = pkgs.mkShell {
