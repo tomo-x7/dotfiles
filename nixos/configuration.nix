@@ -163,7 +163,7 @@ in
   };
   programs.xfconf.enable = true;
   services.gvfs.enable = true;
-  services.thumbler.enable = true;
+  services.tumbler.enable = true;
 
   i18n.inputMethod.enable = true;
   i18n.inputMethod.type = "fcitx5";
