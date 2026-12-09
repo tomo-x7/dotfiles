@@ -9,6 +9,10 @@
       url = "git+https://github.com/CluelessCatBurger/wl_shimeji?submodules=1"; # We have to use git to pull the submodules
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    wl_shimeji_sway = {
+      url = "git+https://github.com/tomo-x7/wl_shimeji.swaysupport";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs = { self, nixpkgs, sops-nix, home-manager, ... }@inputs:
   let
