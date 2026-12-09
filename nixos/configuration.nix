@@ -142,6 +142,9 @@ in
     bluez
     bluetui
     avahi
+    file-roller
+    unzip
+    _7zz
   ];
 
   programs.fish.enable = true;
@@ -150,6 +153,17 @@ in
     enable = true;
     wrapperFeatures.gtk = true;
   };
+
+  programs.thunar = {
+    enable = true;
+    plugins = with pkgs; [
+      thunar-archive-plugin
+      thunar-volman
+    ];
+  };
+  programs.xfconf.enable = true;
+  services.gvfs.enable = true;
+  services.thumbler.enable = true;
 
   i18n.inputMethod.enable = true;
   i18n.inputMethod.type = "fcitx5";
