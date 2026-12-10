@@ -145,6 +145,7 @@ in
     file-roller
     unzip
     _7zz
+    loupe
   ];
 
   programs.fish.enable = true;

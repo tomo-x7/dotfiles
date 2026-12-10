@@ -186,11 +186,11 @@
         "wl_shimeji": "wl_shimeji_2"
       },
       "locked": {
-        "lastModified": 1796845129,
-        "narHash": "sha256-GBQlH+9/7sbTj1w+4Kgv9119z5Pqi+Zye2S7TmiTby0=",
+        "lastModified": 1796860940,
+        "narHash": "sha256-9tf7A1V3UOGFFddgZLBgziDkvlx6qeftWhf6+y0fqEs=",
         "ref": "refs/heads/main",
-        "rev": "ccdce072e42dd38df79a214a2e0296b9ba35f5f9",
-        "revCount": 1,
+        "rev": "b58e1645c252a15b314f94af33865dbbf6d92d2f",
+        "revCount": 2,
         "type": "git",
         "url": "https://github.com/tomo-x7/wl_shimeji.swaysupport"
       },
