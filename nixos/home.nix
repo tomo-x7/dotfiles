@@ -12,7 +12,7 @@
     nodejs_26
     inputs.wl_shimeji.packages.${stdenv.hostPlatform.system}.default
     inputs.wl_shimeji_sway.packages.${stdenv.hostPlatform.system}.default
-
+    sway-contrib.grimshot
   ];
   programs.git = {
     enable = true;
