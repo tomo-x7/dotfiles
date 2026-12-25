@@ -146,6 +146,8 @@ in
     unzip
     _7zz
     loupe
+    grim
+    satty
   ];
 
   programs.fish.enable = true;
