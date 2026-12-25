@@ -12,6 +12,7 @@
     wl_shimeji_sway = {
       url = "git+https://github.com/tomo-x7/wl_shimeji.swaysupport";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.wl_shimeji.follows = "wl_shimeji";
     };
   };
   outputs = { self, nixpkgs, sops-nix, home-manager, ... }@inputs:
