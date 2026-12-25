@@ -139,19 +139,19 @@
         ]
       },
       "locked": {
-        "lastModified": 1786602151,
-        "narHash": "sha256-WXvjsLAdcWozy0LS0h1/915v/sqxVp0Z5Pa9XYagFvc=",
+        "lastModified": 1797877748,
+        "narHash": "sha256-i8Fl6CFr2DnXn++YLJYz1WZowhKlhRg3Qtt/UaGS2uo=",
         "ref": "refs/heads/main",
-        "rev": "787b5a072a9d1439af26fb2d247ba0822498023c",
-        "revCount": 248,
+        "rev": "6d8405c5932b1bef95bf269bc19278fd94f0bdfe",
+        "revCount": 249,
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/CluelessCatBurger/wl_shimeji"
+        "url": "https://github.com/tomo-x7/wl_shimeji"
       },
       "original": {
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/CluelessCatBurger/wl_shimeji"
+        "url": "https://github.com/tomo-x7/wl_shimeji"
       }
     },
     "wl_shimeji_2": {

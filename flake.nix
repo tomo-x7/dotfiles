@@ -6,7 +6,7 @@
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     wl_shimeji = {
-      url = "git+https://github.com/CluelessCatBurger/wl_shimeji?submodules=1"; # We have to use git to pull the submodules
+      url = "git+https://github.com/tomo-x7/wl_shimeji?submodules=1"; # We have to use git to pull the submodules
       inputs.nixpkgs.follows = "nixpkgs";
     };
     wl_shimeji_sway = {
